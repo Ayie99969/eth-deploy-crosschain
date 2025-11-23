@@ -25,11 +25,11 @@
   "homepage": "https://github.com/frozeman/eth-deploy-crosschain#readme",
   "license": "Apache-2.0",
   "dependencies": {
-    "eth-lib": "^0.1.29",
+    "eth-lib": "^0.2.8",
     "ethereumjs-tx": "^2.1.2",
     "ethers": "^5.0.19"
   },
   "devDependencies": {
-    "mocha": "^8.2.1"
+    "mocha": "^11.7.5"
   }
 }
